@@ -1,8 +1,8 @@
 {
   "files": {
     "app.bundle.js": {
-      "bytes": 15750340,
-      "sha256": "2b9f89f0a250800613fff966c358c5b4e55d69336bdca2f50c8f4943f8defdc7"
+      "bytes": 15755944,
+      "sha256": "fc86eab264b1678e3ac04e9f4d89be722c6704c0bc5dc59e3fc3d6c8013cdfdb"
     },
     "apple-touch-icon.png": {
       "bytes": 5250,
@@ -74,7 +74,7 @@
     },
     "index.html": {
       "bytes": 20747,
-      "sha256": "bacb52f85eb807a7d346e053738b23dae7f23c37917c30b80e9ecbb9764f021d"
+      "sha256": "67e8ad0841c21b4170766229c8ee053b69c9f5ddf311ce7725c8acffa9396d89"
     },
     "styles.css": {
       "bytes": 60522,
