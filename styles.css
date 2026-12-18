@@ -2461,6 +2461,7 @@ html.night-view {
   color-scheme: dark;
   --ink: #efefed;
   --muted: #aaa9a5;
+  --action-button-bg: #a0a09d;
   --paper: #242526;
   --panel: rgba(48, 48, 48, .94);
   --line: rgba(240, 240, 238, .16);
@@ -2643,7 +2644,7 @@ html.night-view .snapshot-actions button,
 html.night-view .description-resource-button,
 html.night-view .snapshot-dialog .snapshot-actions button,
 html.night-view .view-panel .description-content .description-resource-button {
-  background: #efefed;
+  background: var(--action-button-bg);
   color: #242526;
 }
 
@@ -2652,7 +2653,7 @@ html.night-view .description-resource-button:hover,
 html.night-view .snapshot-dialog .snapshot-actions button:hover,
 html.night-view .view-panel .description-content .description-resource-button:hover {
   border-color: rgba(240, 240, 238, .16);
-  background: #d8d8d6;
+  background: #90908d;
   color: #242526;
   transform: none;
 }
@@ -2697,7 +2698,7 @@ html.night-view .gallery-morph-tuning input[type="range"] {
   html.night-view .description-resource-button:hover,
   html.night-view .view-panel .description-content .description-resource-button:hover {
     border-color: rgba(240, 240, 238, .16);
-    background: #efefed;
+    background: var(--action-button-bg);
     color: #242526;
     transform: none;
   }

@@ -74,11 +74,11 @@
     },
     "index.html": {
       "bytes": 20747,
-      "sha256": "66f07441e808bdc9906348574d8bfa85f5f5e0c9370238976d21e6598e5a2945"
+      "sha256": "7922d980198a159f0ea7a44e4ad16000719681a4a944b9fb180c5bd18261890c"
     },
     "styles.css": {
-      "bytes": 60522,
-      "sha256": "e92c7910bc6f7273a68ec8404191fb68d1875c547d8d58c127db4237964d7221"
+      "bytes": 60585,
+      "sha256": "afa69d086f556131398bd9227950968342c8220921c23a166843c13ecd636860"
     },
     "typography.css": {
       "bytes": 1060,
